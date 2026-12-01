@@ -733,30 +733,30 @@ html[data-theme="dark"] .filter-field select {
     </nav>
 
     <div class="dashboard-toolbar" role="group" aria-label="إعدادات العرض والطباعة">
-      <button type="button" id="themeToggle" class="toolbar-btn" onclick="dashboardToggleTheme()" aria-label="تفعيل الوضع الداكن" aria-pressed="false">
+      <button type="button"  class="toolbar-btn" onclick="dashboardToggleTheme()" aria-label="تفعيل الوضع الداكن" aria-pressed="false">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.7 13A9 9 0 0 1 11 3.3 9 9 0 1 0 20.7 13Z"/></svg><span id="themeLabel">الوضع الداكن</span>
       </button>
-      <button type="button" id="printDashboard" class="toolbar-btn" onclick="dashboardPrint()" aria-label="طباعة التبويب الحالي">
+      <button type="button"  class="toolbar-btn" onclick="dashboardPrint()" aria-label="طباعة التبويب الحالي">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6zM18 12h.01"/></svg><span>طباعة</span>
       </button>
     </div>
 
-    <main id="dashboardRoot" class="hidden">
-      <section id="beds-section" class="dashboard-section" role="tabpanel" aria-label="الأسرة">
+    <main  class="hidden">
+      <section  class="dashboard-section" role="tabpanel" aria-label="الأسرة">
         <div class="section-head"><div><h2 class="section-title">الأسرة</h2><p class="section-subtitle">أسرة أقسام الداخلي - الرعايات - الحضانات - الطوارئ و الاستقبال</p></div></div>
         <div class="filters-grid two-cols">
-          <div class="filter-field"><label for="bedsHospital">المستشفيات</label><select id="bedsHospital"></select></div>
-          <div class="filter-field"><label for="bedsDepartment">القسم</label><select id="bedsDepartment"></select></div>
+          <div class="filter-field"><label for="bedsHospital">المستشفيات</label><select ></select></div>
+          <div class="filter-field"><label for="bedsDepartment">القسم</label><select ></select></div>
         </div>
         <div class="kpi-grid">
-          <div class="kpi-card active"><div class="label">المفعل</div><div id="bedsActive" class="value">0</div></div>
-          <div class="kpi-card inactive"><div class="label">الغير مفعل</div><div id="bedsInactive" class="value">0</div></div>
-          <div class="kpi-card broken"><div class="label">المعطل</div><div id="bedsBroken" class="value">0</div></div>
-          <div class="kpi-card total"><div class="label">الاجمالي</div><div id="bedsTotal" class="value">0</div></div>
+          <div class="kpi-card active"><div class="label">المفعل</div><div  class="value">0</div></div>
+          <div class="kpi-card inactive"><div class="label">الغير مفعل</div><div  class="value">0</div></div>
+          <div class="kpi-card broken"><div class="label">المعطل</div><div  class="value">0</div></div>
+          <div class="kpi-card total"><div class="label">الاجمالي</div><div  class="value">0</div></div>
         </div>
-        <div id="bedsDepartmentCards" class="subcards-wrapper"></div>
+        <div  class="subcards-wrapper"></div>
         <div class="charts-grid">
-          <div class="chart-card"><h3 class="chart-title">توزيع الأسرة حسب القسم</h3><div id="bedsDeptChart" class="chart-box"></div></div>
+          <div class="chart-card"><h3 class="chart-title">توزيع الأسرة حسب القسم</h3><div  class="chart-box"></div></div>
           <div class="chart-card"><h3 class="chart-title">حالة الأسرة</h3><div id="bedsStatusChart" class="chart-box"></div></div>
         </div>
         <div class="table-card"><h3 class="table-title">تفاصيل الأسرة حسب المستشفى والقسم</h3><div class="table-wrap"><table id="bedsTable"></table></div></div>
