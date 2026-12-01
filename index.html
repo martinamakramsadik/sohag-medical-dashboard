@@ -734,7 +734,7 @@ html[data-theme="dark"] .filter-field select {
 
     <div class="dashboard-toolbar" role="group" aria-label="إعدادات العرض والطباعة">
       <button type="button"  class="toolbar-btn" onclick="dashboardToggleTheme()" aria-label="تفعيل الوضع الداكن" aria-pressed="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.7 13A9 9 0 0 1 11 3.3 9 9 0 1 0 20.7 13Z"/></svg><span id="themeLabel">الوضع الداكن</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.7 13A9 9 0 0 1 11 3.3 9 9 0 1 0 20.7 13Z"/></svg><span >الوضع الداكن</span>
       </button>
       <button type="button"  class="toolbar-btn" onclick="dashboardPrint()" aria-label="طباعة التبويب الحالي">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6zM18 12h.01"/></svg><span>طباعة</span>
@@ -757,17 +757,17 @@ html[data-theme="dark"] .filter-field select {
         <div  class="subcards-wrapper"></div>
         <div class="charts-grid">
           <div class="chart-card"><h3 class="chart-title">توزيع الأسرة حسب القسم</h3><div  class="chart-box"></div></div>
-          <div class="chart-card"><h3 class="chart-title">حالة الأسرة</h3><div id="bedsStatusChart" class="chart-box"></div></div>
+          <div class="chart-card"><h3 class="chart-title">حالة الأسرة</h3><div  class="chart-box"></div></div>
         </div>
-        <div class="table-card"><h3 class="table-title">تفاصيل الأسرة حسب المستشفى والقسم</h3><div class="table-wrap"><table id="bedsTable"></table></div></div>
+        <div class="table-card"><h3 class="table-title">تفاصيل الأسرة حسب المستشفى والقسم</h3><div class="table-wrap"><table ></table></div></div>
       </section>
 
-      <section id="critical-section" class="dashboard-section" role="tabpanel" aria-label="التجهيزات" hidden>
+      <section  class="dashboard-section" role="tabpanel" aria-label="التجهيزات" hidden>
         <div class="section-head"><div><h2 class="section-title">التجهيزات</h2><p class="section-subtitle">تجهيزات الاقسام الحرجة</p></div></div>
         <div class="filters-grid">
-          <div class="filter-field"><label for="criticalHospital">المستشفي</label><select id="criticalHospital"></select></div>
-          <div class="filter-field"><label for="criticalDepartment">القسم</label><select id="criticalDepartment"></select></div>
-          <div class="filter-field"><label for="criticalDevice">الجهاز</label><select id="criticalDevice"></select></div>
+          <div class="filter-field"><label for="criticalHospital">المستشفي</label><select ></select></div>
+          <div class="filter-field"><label for="criticalDepartment">القسم</label><select ></select></div>
+          <div class="filter-field"><label for="criticalDevice">الجهاز</label><select ></select></div>
         </div>
         <div class="kpi-grid">
           <div class="kpi-card active"><div class="label">مفعل</div><div id="criticalActive" class="value">0</div></div>
